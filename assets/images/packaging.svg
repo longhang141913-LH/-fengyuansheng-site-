@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400" role="img" aria-label="Gift box packaging illustration">
+  <defs>
+    <linearGradient id="boxTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2f5d3a"/>
+      <stop offset="100%" stop-color="#1f4429"/>
+    </linearGradient>
+    <linearGradient id="boxFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a5335"/>
+      <stop offset="100%" stop-color="#17371f"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="250" cy="350" rx="170" ry="20" fill="#000" opacity="0.08"/>
+  <path d="M110 150 L250 100 L390 150 L250 200 Z" fill="url(#boxTop)"/>
+  <path d="M110 150 L250 200 L250 330 L110 280 Z" fill="url(#boxFace)"/>
+  <path d="M390 150 L250 200 L250 330 L390 280 Z" fill="#224a2e"/>
+  <path d="M250 200 L250 330" stroke="#0f2c18" stroke-width="2" opacity="0.5"/>
+  <path d="M180 124 L320 124 L320 174 L180 174 Z" fill="#d9b24c" opacity="0.15"/>
+  <rect x="180" y="128" width="140" height="60" rx="6" fill="#e8c96a"/>
+  <text x="250" y="166" font-family="Georgia, serif" font-size="22" fill="#1f4429" text-anchor="middle" letter-spacing="2">FENGTANG</text>
+  <path d="M250 100 L250 150" stroke="#e8c96a" stroke-width="3" opacity="0.7"/>
+  <path d="M250 100 C235 82 205 84 205 66 C205 52 226 48 250 76 C274 48 295 52 295 66 C295 84 265 82 250 100 Z" fill="#c9a24c"/>
+</svg>

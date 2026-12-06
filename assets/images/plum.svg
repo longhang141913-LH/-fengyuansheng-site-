@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Fengtang plum fruit illustration">
+  <defs>
+    <radialGradient id="plumBody" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#eaf3b0"/>
+      <stop offset="45%" stop-color="#c9d96a"/>
+      <stop offset="100%" stop-color="#8fae3c"/>
+    </radialGradient>
+    <radialGradient id="plumBody2" cx="40%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#f0e6a8"/>
+      <stop offset="50%" stop-color="#d8cf6e"/>
+      <stop offset="100%" stop-color="#a8a23f"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5d8a3a"/>
+      <stop offset="100%" stop-color="#335c25"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="240" cy="430" rx="150" ry="22" fill="#000" opacity="0.08"/>
+  <g>
+    <path d="M240 96 C150 96 92 176 92 274 C92 372 156 432 240 432 C324 432 388 372 388 274 C388 176 330 96 240 96 Z" fill="url(#plumBody)"/>
+    <path d="M240 120 C176 120 132 182 132 258 C132 330 178 388 240 388 C302 388 348 330 348 258 C348 182 304 120 240 120 Z" fill="url(#plumBody2)" opacity="0.35"/>
+    <path d="M240 96 C232 78 236 62 252 52" fill="none" stroke="#5a4321" stroke-width="9" stroke-linecap="round"/>
+    <path d="M252 60 C292 40 340 52 356 84 C316 100 274 92 252 60 Z" fill="url(#leaf)"/>
+    <path d="M252 60 C292 62 322 74 344 88" fill="none" stroke="#28491d" stroke-width="2.5" opacity="0.6"/>
+    <ellipse cx="180" cy="196" rx="26" ry="40" fill="#fff" opacity="0.28" transform="rotate(-28 180 196)"/>
+    <circle cx="158" cy="168" r="9" fill="#fff" opacity="0.5"/>
+    <path d="M300 350 C322 336 340 336 356 348" fill="none" stroke="#7c9a33" stroke-width="3" opacity="0.4"/>
+  </g>
+</svg>
