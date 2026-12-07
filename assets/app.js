@@ -32,4 +32,35 @@ document.addEventListener("DOMContentLoaded", function () {
   } else {
     reveal.forEach(function (el) { el.classList.add("in"); });
   }
+
+  // 证书灯箱
+  var lightbox = document.getElementById("certLightbox");
+  if (lightbox) {
+    var lbImg = lightbox.querySelector(".cert-lightbox-img");
+    var lbCap = lightbox.querySelector(".cert-lightbox-cap");
+    var closeBtn = lightbox.querySelector(".cert-close");
+    document.querySelectorAll(".cert-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        lbImg.src = btn.getAttribute("data-src");
+        var fig = btn.closest("figure");
+        var cap = fig ? fig.querySelector("figcaption") : null;
+        lbCap.innerHTML = cap ? cap.innerHTML : "";
+        lightbox.classList.add("open");
+        lightbox.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      });
+    });
+    function closeLB() {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+    if (closeBtn) closeBtn.addEventListener("click", closeLB);
+    lightbox.addEventListener("click", function (e) {
+      if (e.target === lightbox || e.target.classList.contains("cert-lightbox-img")) closeLB();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && lightbox.classList.contains("open")) closeLB();
+    });
+  }
 });
